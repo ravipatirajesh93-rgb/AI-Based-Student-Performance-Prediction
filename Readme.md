@@ -69,13 +69,13 @@ Output:
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ravipatirajesh93-rgb/AI-Based-Student-Performance-Prediction.git
 ```
 
 ### 2. Open the project folder
 
 ```bash
-cd Student_Performance_Prediction
+cd AI-Based-Student-Performance-Prediction
 ```
 
 ### 3. Create a virtual environment
