@@ -1,7 +1,11 @@
 # 🎓 AI-Based Student Performance Prediction System
 
 An intelligent student academic performance prediction system built using Python, Machine Learning and Streamlit.
+## 🌐 Live Demo
 
+**Live Application:** https://ai-based-student-performance-prediction-8hxnkjnpthslc4uwgjjy2a.streamlit.app/
+
+**GitHub Repository:** https://github.com/ravipatirajesh93-rgb/AI-Based-Student-Performance-Prediction
 ## 📌 Project Overview
 
 The AI-Based Student Performance Prediction System predicts whether a student is likely to Pass or Fail based on academic and lifestyle information.
