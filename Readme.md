@@ -1,3 +1,32 @@
+what is the project about
+🎓 AI-Based Student Performance Prediction System Using Machine Learning
+Your project is a machine-learning-based web application that predicts whether a student is likely to Pass or Fail based on their academic performance and study habits.
+
+In simple words, your project helps identify students who may need academic improvement by analyzing their study hours, attendance, previous marks, assignment completion and sleep hours.1. What problem does your project solve?
+In colleges, teachers may find it difficult to identify students who are at risk of failing before examinations.
+
+Your project addresses this problem by:
+- Collecting student academic information.
+- Analyzing student performance using Machine Learning.
+- Predicting whether the student is likely to Pass or Fail.
+- Providing recommendations to improve performance.2. How does your project work?
+1. Student Input
+
+Study hours, attendance, previous marks, assignments and sleep hours
+
+2. Machine Learning Model
+
+Custom K-Nearest Neighbors (KNN) algorithm
+
+3. Performance Prediction
+
+Predicts Pass or Fail and displays confidence based on neighbor votes
+
+4. Student Dashboard
+
+Displays student details, recommendations, charts and analytics
+
+<img width="485" height="292" alt="image" src="https://github.com/user-attachments/assets/67a4f1a4-e63e-4bac-a2cb-98ea90e3269b" />
 # 🎓 AI-Based Student Performance Prediction System
 
 An intelligent student academic performance prediction system built using Python, Machine Learning and Streamlit.
